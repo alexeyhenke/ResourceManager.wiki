@@ -1,3 +1,3 @@
 # Welcome to the ResourceManager wiki!
 
-see next page >>
+[Техническое-описание](https://github.com/alexeyhenke/ResourceManager/wiki/Техническое-описание-“Ресурс-Менеджер”)
